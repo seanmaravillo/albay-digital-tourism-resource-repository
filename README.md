@@ -1,1 +1,1 @@
-# albay-digital-tourism-resource-repository
+# Albay Digital Tourism Resource Repository
