@@ -4,6 +4,11 @@
 @source '../../storage/framework/views/*.php';
 
 @theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-sans: 'Source Sans 3', ui-sans-serif, system-ui, sans-serif;
+    --color-cool-white: #F9F9FC;
+    --color-black: #121212;
+    --color-light-gray: #e0e0e0;
+    --color-dark-gray: #888888;
+    --color-blue: #0A2A78;
+    --color-orange: #F97316;
 }
